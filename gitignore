@@ -1,0 +1,5 @@
+~$*
+*.log
+console.log
+.DS_Store
+Thumbs.db
